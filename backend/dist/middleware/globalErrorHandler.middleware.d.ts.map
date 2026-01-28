@@ -1,0 +1,1 @@
+{"version":3,"file":"globalErrorHandler.middleware.d.ts","sourceRoot":"","sources":["../../src/middleware/globalErrorHandler.middleware.ts"],"names":[],"mappings":"AAAA,OAAO,EAAE,OAAO,EAAE,QAAQ,EAAE,YAAY,EAAE,MAAM,SAAS,CAAC;AAE1D,eAAO,MAAM,kBAAkB,GAC3B,KAAK,GAAG,EACR,KAAK,OAAO,EACZ,KAAK,QAAQ,EACb,MAAM,YAAY,SAQrB,CAAA"}
